@@ -1,7 +1,7 @@
 # Atividade 2 — Monitoramento em tempo real (sensor virtual)
 
 **Componente:** CVMI – Comissionamento Virtual · **Turma:** STMI_6
-**Nome:** ____________________ · **Nº:** ____ · **Commit:** `<cole aqui o link do commit>`
+**Nome:** Gabriel Rodrigues de Almeida **Commit:** `<https://github.com/lorem-mellohi/CVMI-Comissionamento-Virtual/commit/<hash>>`
 
 Simulação de um sensor (como uma ESP32 lendo temperatura) que envia uma nova leitura a cada 2 s para um painel
 estilo HMI: barra 3D, valor numérico e mudança de cor para **vermelho** quando o valor entra na faixa de alarme.
